@@ -1,0 +1,36 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.logoimage{
+    margin-left: 100px;
+}
+
+.list{
+    gap: 4px;
+}
+.body{
+    margin-top: 190px;
+    margin-left: 100px;
+
+}
+.bodytext{
+    margin-top: 40px;
+}
+.bodyimage{
+    margin-right:300px ;
+    margin-top:-200px ;
+}
+.bodybutton{
+    display: flex;
+    margin-bottom: -600px;
+    margin-right: 300px;
+}
